@@ -1,0 +1,1830 @@
+[
+ {
+  "id": "yushan-main",
+  "name": "玉山主峰",
+  "type": "peak",
+  "lat": 23.469987,
+  "lon": 120.957274,
+  "elevationM": 3952,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為一等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/3428095932",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26479",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://www.wikidata.org/wiki/Q500275",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "yushan-north",
+  "name": "玉山北峰",
+  "type": "peak",
+  "lat": 23.48757,
+  "lon": 120.959497,
+  "elevationM": 3858,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自「玉山國家公園山峰點位」（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/625239452",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/7453",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://www.wikidata.org/wiki/Q15955007",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "yushan-east",
+  "name": "玉山東峰",
+  "type": "peak",
+  "lat": 23.470743,
+  "lon": 120.965193,
+  "elevationM": 3869,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自「玉山國家公園山峰點位」（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/625245738",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/7453",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://www.wikidata.org/wiki/Q15930821",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "yushan-west",
+  "name": "玉山西峰",
+  "type": "peak",
+  "lat": 23.471871,
+  "lon": 120.933729,
+  "elevationM": 3518,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自「玉山國家公園山峰點位」（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/3355904061",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/7453",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://www.wikidata.org/wiki/Q16058568",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "yushan-south",
+  "name": "玉山南峰",
+  "type": "peak",
+  "lat": 23.446594,
+  "lon": 120.958951,
+  "elevationM": 3844,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自「玉山國家公園山峰點位」（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/625242828",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/7453",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://www.wikidata.org/wiki/Q16058613",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "yushan-front",
+  "name": "玉山前峰",
+  "type": "peak",
+  "lat": 23.475578,
+  "lon": 120.917663,
+  "elevationM": 3239,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/625249201",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "xueshan-main",
+  "name": "雪山主峰",
+  "type": "peak",
+  "lat": 24.383404,
+  "lon": 121.231797,
+  "elevationM": 3886,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為一等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2101224904",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26479",
+   "https://www.wikidata.org/wiki/Q707720",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "xueshan-north",
+  "name": "雪山北峰",
+  "type": "peak",
+  "lat": 24.414714,
+  "lon": 121.240404,
+  "elevationM": 3703,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473329",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q15927129",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "xueshan-east",
+  "name": "雪山東峰",
+  "type": "peak",
+  "lat": 24.388732,
+  "lon": 121.271962,
+  "elevationM": 3201,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473334",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q15928856",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "hehuan-main",
+  "name": "合歡山主峰",
+  "type": "peak",
+  "lat": 24.142606,
+  "lon": 121.271195,
+  "elevationM": 3417,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/1660542386",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q21042905",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "hehuan-east",
+  "name": "合歡山東峰",
+  "type": "peak",
+  "lat": 24.135666,
+  "lon": 121.281113,
+  "elevationM": 3418,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自 1/25000 經建版地形圖（內政部國土測繪中心）",
+  "sources": [
+   "https://www.openstreetmap.org/node/10839210243",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/176794",
+   "https://www.wikidata.org/wiki/Q10916841",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "hehuan-north",
+  "name": "合歡山北峰",
+  "type": "peak",
+  "lat": 24.181513,
+  "lon": 121.281594,
+  "elevationM": 3422,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為二等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/800395557",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26483",
+   "https://www.wikidata.org/wiki/Q10902583",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "hehuan-west",
+  "name": "合歡山西峰",
+  "type": "peak",
+  "lat": 24.177644,
+  "lon": 121.24454,
+  "elevationM": 3145,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473318",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "shimen",
+  "name": "石門山",
+  "type": "peak",
+  "lat": 24.152422,
+  "lon": 121.284546,
+  "elevationM": 3237,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/800396801",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q16929152",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "qilai-main",
+  "name": "奇萊主山",
+  "type": "peak",
+  "lat": 24.086458,
+  "lon": 121.323263,
+  "elevationM": 3560,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473288",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q10942220",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "qilai-north",
+  "name": "奇萊北峰",
+  "type": "peak",
+  "lat": 24.118338,
+  "lon": 121.334546,
+  "elevationM": 3607,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為一等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268441047",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26479",
+   "https://www.wikidata.org/wiki/Q10942221",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "qilai-south",
+  "name": "奇萊南峰",
+  "type": "peak",
+  "lat": 24.061299,
+  "lon": 121.279975,
+  "elevationM": 3358,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為二等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473289",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26483",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nanhu-main",
+  "name": "南湖大山",
+  "type": "peak",
+  "lat": 24.361812,
+  "lon": 121.439377,
+  "elevationM": 3742,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為一等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268441044",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26479",
+   "https://www.wikidata.org/wiki/Q3870130",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nanhu-north",
+  "name": "南湖北山",
+  "type": "peak",
+  "lat": 24.38367,
+  "lon": 121.437256,
+  "elevationM": 3536,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2482550800",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q21652247",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "zhongyangjian",
+  "name": "中央尖山",
+  "type": "peak",
+  "lat": 24.310224,
+  "lon": 121.416265,
+  "elevationM": 3705,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268441042",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q5061754",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dabajian",
+  "name": "大霸尖山",
+  "type": "peak",
+  "lat": 24.457742,
+  "lon": 121.257999,
+  "elevationM": 3492,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為二等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/4705115484",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26483",
+   "https://www.wikidata.org/wiki/Q5207405",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "xiaobajian",
+  "name": "小霸尖山",
+  "type": "peak",
+  "lat": 24.4556,
+  "lon": 121.252122,
+  "elevationM": 3418,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自百岳分級表（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/1529106726",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://www.nps.gov.tw/uploads/files/674eef7c8149c707bf58a8e8892c64e4.pdf",
+   "https://www.wikidata.org/wiki/Q11035333",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "xiuguluan",
+  "name": "秀姑巒山",
+  "type": "peak",
+  "lat": 23.49685,
+  "lon": 121.057457,
+  "elevationM": 3825,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自「玉山國家公園山峰點位」（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2482536203",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/7453",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://www.wikidata.org/wiki/Q1778890",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "mabolasi",
+  "name": "馬博拉斯山",
+  "type": "peak",
+  "lat": 23.520401,
+  "lon": 121.067108,
+  "elevationM": 3785,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自「玉山國家公園山峰點位」（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/5582288246",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/7453",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://www.wikidata.org/wiki/Q15946852",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "guanshan",
+  "name": "關山",
+  "type": "peak",
+  "lat": 23.228183,
+  "lon": 120.911744,
+  "elevationM": 3668,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為二等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268441054",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26483",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "beidawu",
+  "name": "北大武山",
+  "type": "peak",
+  "lat": 22.627061,
+  "lon": 120.761381,
+  "elevationM": 3092,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為一等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2299246284",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26479",
+   "https://www.wikidata.org/wiki/Q10902726",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nenggao",
+  "name": "能高山",
+  "type": "peak",
+  "lat": 23.992321,
+  "lon": 121.260238,
+  "elevationM": 3262,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473312",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q13652460",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "nenggao-south",
+  "name": "能高山南峰",
+  "type": "peak",
+  "lat": 23.965366,
+  "lon": 121.278112,
+  "elevationM": 3349,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為二等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473315",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26483",
+   "https://www.wikidata.org/wiki/Q15893981",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "baishi",
+  "name": "白石山",
+  "type": "peak",
+  "lat": 23.907481,
+  "lon": 121.274865,
+  "elevationM": 3110,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2482547866",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "taguan",
+  "name": "塔關山",
+  "type": "peak",
+  "lat": 23.251939,
+  "lon": 120.941244,
+  "elevationM": 3222,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473286",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q10930958",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kuhanuoxin",
+  "name": "庫哈諾辛山",
+  "type": "peak",
+  "lat": 23.262739,
+  "lon": 120.900024,
+  "elevationM": 3115,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473292",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q11063480",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dajian",
+  "name": "大劍山",
+  "type": "peak",
+  "lat": 24.340927,
+  "lon": 121.200501,
+  "elevationM": 3594,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/1529078482",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q5209875",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "pintian",
+  "name": "品田山",
+  "type": "peak",
+  "lat": 24.4283,
+  "lon": 121.266766,
+  "elevationM": 3524,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自百岳分級表（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2101226634",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://www.nps.gov.tw/uploads/files/674eef7c8149c707bf58a8e8892c64e4.pdf",
+   "https://www.wikidata.org/wiki/Q3905324",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "taoshan",
+  "name": "桃山",
+  "type": "peak",
+  "lat": 24.432635,
+  "lon": 121.304893,
+  "elevationM": 3325,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473297",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q7684240",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "chiyou",
+  "name": "池有山",
+  "type": "peak",
+  "lat": 24.431098,
+  "lon": 121.288154,
+  "elevationM": 3303,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/1529104910",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://hike.taiwan.gov.tw/nationpark/manasystem/news/files/news/4c275873-0c64-452e-9407-278f219d65ce.pdf",
+   "https://www.wikidata.org/wiki/Q11135731",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "bilu",
+  "name": "畢祿山",
+  "type": "peak",
+  "lat": 24.213577,
+  "lon": 121.347187,
+  "elevationM": 3371,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473300",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q16929134",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "yangtou",
+  "name": "羊頭山",
+  "type": "peak",
+  "lat": 24.20869,
+  "lon": 121.37973,
+  "elevationM": 3035,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473306",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q16929205",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "junda",
+  "name": "郡大山",
+  "type": "peak",
+  "lat": 23.57733,
+  "lon": 120.962518,
+  "elevationM": 3263,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自「玉山國家公園山峰點位」（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2287592222",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/7453",
+   "https://www.wikidata.org/wiki/Q15895145",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dongjunda",
+  "name": "東郡大山",
+  "type": "peak",
+  "lat": 23.626807,
+  "lon": 121.091867,
+  "elevationM": 3619,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為一等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/660060601",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26479",
+   "https://www.wikidata.org/wiki/Q5295951",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "zhuoshe",
+  "name": "卓社大山",
+  "type": "peak",
+  "lat": 23.834533,
+  "lon": 121.115853,
+  "elevationM": 3369,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為二等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2482534740",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26483",
+   "https://www.wikidata.org/wiki/Q10906098",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "ganzhuowan",
+  "name": "干卓萬山",
+  "type": "peak",
+  "lat": 23.876045,
+  "lon": 121.13896,
+  "elevationM": 3284,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為二等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2482534753",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26483",
+   "https://www.wikidata.org/wiki/Q11060564",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "xiangyang",
+  "name": "向陽山",
+  "type": "peak",
+  "lat": 23.284361,
+  "lon": 120.992447,
+  "elevationM": 3603,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473278",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q7506819",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "sancha",
+  "name": "三叉山",
+  "type": "peak",
+  "lat": 23.297193,
+  "lon": 121.028665,
+  "elevationM": 3496,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為一等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/660060600",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26479",
+   "https://www.wikidata.org/wiki/Q10865460",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "batongguan",
+  "name": "八通關山",
+  "type": "peak",
+  "lat": 23.490197,
+  "lon": 121.009602,
+  "elevationM": 3335,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2482563411",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://www.wikidata.org/wiki/Q10892428",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dashuiku",
+  "name": "大水窟山",
+  "type": "peak",
+  "lat": 23.473977,
+  "lon": 121.038477,
+  "elevationM": 3642,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自「玉山國家公園山峰點位」（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/4315785196",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/7453",
+   "https://www.wikidata.org/wiki/Q10936163",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "wuming",
+  "name": "無明山",
+  "type": "peak",
+  "lat": 24.255356,
+  "lon": 121.384707,
+  "elevationM": 3451,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為二等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268441051",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26483",
+   "https://www.wikidata.org/wiki/Q8039235",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "xinkang",
+  "name": "新康山",
+  "type": "peak",
+  "lat": 23.316585,
+  "lon": 121.127618,
+  "elevationM": 3331,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔取自「玉山國家公園山峰點位」（內政部國家公園署）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268473295",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/7453",
+   "https://www.wikidata.org/wiki/Q5491134",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "pingfeng",
+  "name": "屏風山",
+  "type": "peak",
+  "lat": 24.149233,
+  "lon": 121.343015,
+  "elevationM": 3250,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "百岳；海拔為三等三角點（內政部地政司）",
+  "sources": [
+   "https://www.openstreetmap.org/node/2297213046",
+   "https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E7%99%BE%E5%B2%B3",
+   "https://data.gov.tw/dataset/26485",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "qixingshan",
+  "name": "七星山主峰",
+  "type": "peak",
+  "lat": 25.170702,
+  "lon": 121.55344,
+  "elevationM": 1120,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "臺北市最高峰；陽明山國家公園；大屯火山群",
+  "sources": [
+   "https://www.openstreetmap.org/node/4254423699",
+   "https://zh.wikipedia.org/wiki/七星山_(臺北市)",
+   "https://www.wikidata.org/wiki/Q7267977"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "guanyinshan-newtaipei",
+  "name": "觀音山（硬漢嶺）",
+  "type": "peak",
+  "lat": 25.135939,
+  "lon": 121.426676,
+  "elevationM": 616,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "新北市八里/五股；最高點硬漢嶺；淡水河口地標",
+  "sources": [
+   "https://www.openstreetmap.org/node/2268440742",
+   "https://www.wikidata.org/wiki/Q14657877",
+   "https://zh.wikipedia.org/wiki/觀音山_(新北市)",
+   "https://en.wikipedia.org/wiki/Mount_Guanyin_(New_Taipei)"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "lalashan",
+  "name": "拉拉山",
+  "type": "peak",
+  "lat": 24.730383,
+  "lon": 121.434113,
+  "elevationM": 2031,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "桃園/新北界；達觀山自然保護區",
+  "sources": [
+   "https://www.openstreetmap.org/node/2482549350",
+   "https://zh.wikipedia.org/wiki/拉拉山",
+   "https://www.wikidata.org/wiki/Q11076961",
+   "https://en.wikipedia.org/wiki/Lala_Mountain"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "lulinshan",
+  "name": "鹿林山",
+  "type": "peak",
+  "lat": 23.467696,
+  "lon": 120.880788,
+  "elevationM": 2845,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "塔塔加遊憩區；鹿林山三角點；可眺玉山群峰",
+  "sources": [
+   "https://www.openstreetmap.org/node/2341625889",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://www.setn.com/news/291105",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "linzhishan",
+  "name": "麟趾山",
+  "type": "peak",
+  "lat": 23.475578,
+  "lon": 120.892465,
+  "elevationM": 2854,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "塔塔加遊憩區；麟趾山三角點；近距離眺望玉山主峰",
+  "sources": [
+   "https://www.openstreetmap.org/node/2341625890",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://www.setn.com/news/291105"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "guishandao-summit",
+  "name": "龜山島（401高地）",
+  "type": "peak",
+  "lat": 24.841558,
+  "lon": 121.953134,
+  "elevationM": 401,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "宜蘭外海火山島；登島/登頂需申請且有管制；常作為頭城海岸前景",
+  "sources": [
+   "https://www.openstreetmap.org/node/2278520716",
+   "https://www.wikidata.org/wiki/Q717742",
+   "https://en.wikipedia.org/wiki/Guishan_Island_(Yilan)",
+   "https://api.opentopodata.org/v1/aster30m"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "eluanbi-lighthouse",
+  "name": "鵝鑾鼻燈塔",
+  "type": "lighthouse",
+  "lat": 21.902236,
+  "lon": 120.852659,
+  "elevationM": null,
+  "towerHeightM": 21.4,
+  "lightHeightM": 56.4,
+  "note": "航港局燈質表T001（F4602）；白色圓形鐵塔；燈高為圖載高潮線至燈火中心；臺灣本島最南端燈塔",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/310320724",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://zh.wikipedia.org/wiki/鵝鑾鼻燈塔",
+   "https://www.wikidata.org/wiki/Q5367908",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fuguijiao-lighthouse",
+  "name": "富貴角燈塔",
+  "type": "lighthouse",
+  "lat": 25.298531,
+  "lon": 121.536725,
+  "elevationM": null,
+  "towerHeightM": 14.3,
+  "lightHeightM": 31.4,
+  "note": "航港局燈質表T017（F4670）；八角形鋼筋混凝土塔，漆黑白色平行相間條紋。；燈高為圖載高潮線至燈火中心；臺灣本島最北端燈塔；黑白橫紋",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/1500145869",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://www.wikidata.org/wiki/Q10954780",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "sandiaojiao-lighthouse",
+  "name": "三貂角燈塔",
+  "type": "lighthouse",
+  "lat": 25.007544,
+  "lon": 122.001931,
+  "elevationM": null,
+  "towerHeightM": 16.5,
+  "lightHeightM": 100.6,
+  "note": "航港局燈質表T023（F4694）；白色混凝土圓塔；燈高為圖載高潮線至燈火中心；臺灣本島最東端燈塔",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/260052654",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://zh.wikipedia.org/wiki/三貂角燈塔",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "bitoujiao-lighthouse",
+  "name": "鼻頭角燈塔",
+  "type": "lighthouse",
+  "lat": 25.128894,
+  "lon": 121.923625,
+  "elevationM": null,
+  "towerHeightM": 12.3,
+  "lightHeightM": 65.3,
+  "note": "航港局燈質表T022（F4693）；白色混凝土圓塔；燈高為圖載高潮線至燈火中心",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://zh.wikipedia.org/wiki/鼻頭角燈塔",
+   "https://www.wikidata.org/wiki/Q11180117",
+   "https://www.openstreetmap.org/node/861015560",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "yehliu-light",
+  "name": "野柳燈杆",
+  "type": "lighthouse",
+  "lat": 25.213731,
+  "lon": 121.697551,
+  "elevationM": null,
+  "towerHeightM": 11.3,
+  "lightHeightM": 99,
+  "note": "航港局燈質表T020-1（F4672）；白色混凝土圓柱，架於支腳上。；燈高為圖載高潮線至燈火中心；屬燈杆而非燈塔；位於野柳岬",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/2614573750",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "keelung-lighthouse",
+  "name": "基隆燈塔",
+  "type": "lighthouse",
+  "lat": 25.155317,
+  "lon": 121.74763,
+  "elevationM": null,
+  "towerHeightM": 11,
+  "lightHeightM": 40.2,
+  "note": "航港局燈質表T020（F4674）；白色圓形磚塔；燈高為圖載高潮線至燈火中心；位於基隆港西岸",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/368549147",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://www.wikidata.org/wiki/Q101096640",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "keelung-islet-lighthouse",
+  "name": "基隆島燈塔",
+  "type": "lighthouse",
+  "lat": 25.19275,
+  "lon": 121.78697,
+  "elevationM": null,
+  "towerHeightM": 12.3,
+  "lightHeightM": 189.3,
+  "note": "航港局燈質表T018（F4677-2）；黑白色垂直條紋八角形混凝土塔；燈高為圖載高潮線至燈火中心；基隆嶼島頂；登島需搭船",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/2341676054",
+   "https://www.wikidata.org/wiki/Q109606380",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "pengjia-lighthouse",
+  "name": "彭佳嶼燈塔",
+  "type": "lighthouse",
+  "lat": 25.629961,
+  "lon": 122.080616,
+  "elevationM": null,
+  "towerHeightM": 26.2,
+  "lightHeightM": 145.4,
+  "note": "航港局燈質表T021（F4690）；白色圓形磚塔；燈高為圖載高潮線至燈火中心；離島，一般不開放登島",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/528425376",
+   "https://www.wikidata.org/wiki/Q11069686",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "tamsui-lighthouse",
+  "name": "淡水港燈塔",
+  "type": "lighthouse",
+  "lat": 25.17717,
+  "lon": 121.420093,
+  "elevationM": null,
+  "towerHeightM": 32.7,
+  "lightHeightM": 35.2,
+  "note": "航港局燈質表T016（F4664）；白色方形構架鐵塔，上有燈室。；燈高為圖載高潮線至燈火中心；淡水河口；燈質表另列導燈燈高33.2 m",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/6025041585",
+   "https://www.wikidata.org/wiki/Q86671946",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "baishajia-lighthouse",
+  "name": "白沙岬燈塔",
+  "type": "lighthouse",
+  "lat": 25.04131,
+  "lon": 121.07629,
+  "elevationM": null,
+  "towerHeightM": 27.7,
+  "lightHeightM": 36.6,
+  "note": "航港局燈質表T015（F4662）；白色圓形磚塔；燈高為圖載高潮線至燈火中心；桃園觀音",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/708442772",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://www.wikidata.org/wiki/Q15914308",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "fangyuan-lighthouse",
+  "name": "芳苑燈塔",
+  "type": "lighthouse",
+  "lat": 23.971157,
+  "lon": 120.324131,
+  "elevationM": null,
+  "towerHeightM": 37.4,
+  "lightHeightM": 35.7,
+  "note": "航港局燈質表T013（F4659）；黑白色垂直條紋八角形鋼筋混凝土塔；燈高為圖載高潮線至燈火中心；彰化芳苑；黑白直紋八角形",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/1271039808",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://www.wikidata.org/wiki/Q15927547",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "guoshenggang-lighthouse",
+  "name": "國聖港燈塔",
+  "type": "lighthouse",
+  "lat": 23.10072,
+  "lon": 120.036,
+  "elevationM": null,
+  "towerHeightM": 32.7,
+  "lightHeightM": 34.2,
+  "note": "航港局燈質表T005（F4630）；黑白橫紋方錐形木條板鋼架塔；燈高為圖載高潮線至燈火中心；臺南七股外海沙洲；臺灣本島最西端燈塔",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/1271039793",
+   "https://www.wikidata.org/wiki/Q101096639",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "anping-lighthouse",
+  "name": "安平燈塔",
+  "type": "lighthouse",
+  "lat": 22.990834,
+  "lon": 120.147057,
+  "elevationM": null,
+  "towerHeightM": 21.8,
+  "lightHeightM": 22.6,
+  "note": "航港局燈質表T004（F4628）；白色方形構架鐵塔；燈高為圖載高潮線至燈火中心；臺南安平港",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/1271039688",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://www.wikidata.org/wiki/Q33128843",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "kaohsiung-lighthouse",
+  "name": "高雄燈塔（旗後燈塔）",
+  "type": "lighthouse",
+  "lat": 22.615167,
+  "lon": 120.264972,
+  "elevationM": null,
+  "towerHeightM": 15.2,
+  "lightHeightM": 58.2,
+  "note": "航港局燈質表T003（F4618）；白色八角形磚塔；燈高為圖載高潮線至燈火中心；位於旗後山頂",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/3250130923",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://zh.wikipedia.org/wiki/高雄燈塔",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "liuqiu-lighthouse",
+  "name": "琉球嶼燈塔",
+  "type": "lighthouse",
+  "lat": 22.32883,
+  "lon": 120.36653,
+  "elevationM": null,
+  "towerHeightM": 11.6,
+  "lightHeightM": 88.7,
+  "note": "航港局燈質表T002（F4612）；白色混凝土圓塔；燈高為圖載高潮線至燈火中心；小琉球",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/476662470",
+   "https://www.wikidata.org/wiki/Q15927776",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "yuwengdao-lighthouse",
+  "name": "漁翁島燈塔（西嶼燈塔）",
+  "type": "lighthouse",
+  "lat": 23.562555,
+  "lon": 119.469083,
+  "elevationM": null,
+  "towerHeightM": 11,
+  "lightHeightM": 60.7,
+  "note": "航港局燈質表T009（F4652）；白色圓形鐵塔；燈高為圖載高潮線至燈火中心；澎湖西嶼",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/761954108",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://zh.wikipedia.org/wiki/漁翁島燈塔",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "qimei-lighthouse",
+  "name": "七美嶼燈塔",
+  "type": "lighthouse",
+  "lat": 23.190085,
+  "lon": 119.428128,
+  "elevationM": null,
+  "towerHeightM": 8.3,
+  "lightHeightM": 40.8,
+  "note": "航港局燈質表T007（F4642）；白色混凝土圓塔；燈高為圖載高潮線至燈火中心；澎湖七美；燈質表座標與其他來源差約340 m且落海，採OSM/Wikidata",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/10859523157",
+   "https://www.wikidata.org/wiki/Q10864721",
+   "https://zh.wikipedia.org/wiki/七美嶼燈塔",
+   "https://api.opentopodata.org/v1/aster30m",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "dongji-lighthouse",
+  "name": "東吉嶼燈塔",
+  "type": "lighthouse",
+  "lat": 23.26139,
+  "lon": 119.669498,
+  "elevationM": null,
+  "towerHeightM": 24.4,
+  "lightHeightM": 67.1,
+  "note": "航港局燈質表T006（F4640）；黑白色平行橫條紋混凝土圓塔；燈高為圖載高潮線至燈火中心；澎湖南方四島；黑白橫紋",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/1515050579",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://www.wikidata.org/wiki/Q101096636",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "mudou-lighthouse",
+  "name": "目斗嶼燈塔",
+  "type": "lighthouse",
+  "lat": 23.786278,
+  "lon": 119.600411,
+  "elevationM": null,
+  "towerHeightM": 39.9,
+  "lightHeightM": 49,
+  "note": "航港局燈質表T010（F4658）；黑白色相間平行橫條紋圓形鐵塔；燈高為圖載高潮線至燈火中心；澎湖北海；黑白橫紋鐵塔",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/881020401",
+   "https://www.wikidata.org/wiki/Q15920024",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "lyudao-lighthouse",
+  "name": "綠島燈塔",
+  "type": "lighthouse",
+  "lat": 22.676525,
+  "lon": 121.466321,
+  "elevationM": null,
+  "towerHeightM": 33.3,
+  "lightHeightM": 48.2,
+  "note": "航港局燈質表T028（F4724）；白色混凝土圓塔；燈高為圖載高潮線至燈火中心；綠島西北角",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/531151254",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "lanyu-lighthouse",
+  "name": "蘭嶼燈塔",
+  "type": "lighthouse",
+  "lat": 22.080877,
+  "lon": 121.503033,
+  "elevationM": null,
+  "towerHeightM": 14.8,
+  "lightHeightM": 216.5,
+  "note": "航港局燈質表T029（F4726）；白色圓形混凝土塔；燈高為圖載高潮線至燈火中心；燈高216.5 m為全臺最高燈高",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/114444173",
+   "https://www.wikidata.org/wiki/Q17036349",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "hualien-port-lighthouse",
+  "name": "花蓮港燈塔",
+  "type": "lighthouse",
+  "lat": 23.97597,
+  "lon": 121.61369,
+  "elevationM": null,
+  "towerHeightM": 28.4,
+  "lightHeightM": 45.1,
+  "note": "航港局燈質表T026（F4706）；白色方形鋼架鐵塔；燈高為圖載高潮線至燈火中心；白色方形鋼架；位置以燈質表為準",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/10228669194",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "qilaibi-lighthouse",
+  "name": "奇萊鼻燈塔",
+  "type": "lighthouse",
+  "lat": 24.01596,
+  "lon": 121.643847,
+  "elevationM": null,
+  "towerHeightM": 13.4,
+  "lightHeightM": 33.4,
+  "note": "航港局燈質表T025（F4705）；白色五角形鋼筋混凝土塔；燈高為圖載高潮線至燈火中心；花蓮新城",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/699477200",
+   "https://zh.wikipedia.org/wiki/奇萊鼻燈塔",
+   "https://www.wikidata.org/wiki/Q5119929",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "suao-lighthouse",
+  "name": "蘇澳燈塔",
+  "type": "lighthouse",
+  "lat": 24.59989,
+  "lon": 121.88478,
+  "elevationM": null,
+  "towerHeightM": 7.9,
+  "lightHeightM": 56.1,
+  "note": "航港局燈質表T024（F4700）；白色方形混凝土塔；燈高為圖載高潮線至燈火中心；蘇澳港北側；OSM seamark燈高38 m（引海軍舊燈表）與航港局56.1 m不符，採航港局",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/1271039115",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "wuqiu-lighthouse",
+  "name": "烏坵嶼燈塔",
+  "type": "lighthouse",
+  "lat": 24.99205,
+  "lon": 119.453,
+  "elevationM": null,
+  "towerHeightM": 17.89,
+  "lightHeightM": 88.6,
+  "note": "航港局燈質表F001（F3628）；黑色圓形石塔；燈高為圖載高潮線至燈火中心；烏坵為軍事管制島嶼",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/1497974902",
+   "https://www.wikidata.org/wiki/Q15918057",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dongyin-lighthouse",
+  "name": "東引島燈塔（東湧燈塔）",
+  "type": "lighthouse",
+  "lat": 26.365758,
+  "lon": 120.510345,
+  "elevationM": null,
+  "towerHeightM": 14.2,
+  "lightHeightM": 97.8,
+  "note": "航港局燈質表F003（F3644）；白色圓形磚塔；燈高為圖載高潮線至燈火中心；馬祖東引",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/node/5146186234",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://www.wikidata.org/wiki/Q11103346",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "dongju-lighthouse",
+  "name": "東莒島燈塔（東犬燈塔）",
+  "type": "lighthouse",
+  "lat": 25.96769,
+  "lon": 119.985754,
+  "elevationM": null,
+  "towerHeightM": 19.5,
+  "lightHeightM": 78.3,
+  "note": "航港局燈質表F002（F3634）；白色圓形石塔；燈高為圖載高潮線至燈火中心；馬祖東莒",
+  "sources": [
+   "https://www.motcmpb.gov.tw/Information/Detail/23063b1d-8d58-416f-b350-5f6152f9cdc8?SiteId=1&NodeId=554",
+   "https://data.gov.tw/dataset/28142",
+   "https://www.openstreetmap.org/way/1138106436",
+   "https://www.motcmpb.gov.tw/Information/Detail/e611c750-1cea-4f35-b153-f70b1c4ce9f6?SiteId=1&NodeId=554",
+   "https://www.wikidata.org/wiki/Q17499085",
+   "https://navy.mnd.gov.tw/Files/Others/02_%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E7%87%88%E8%A1%A8_%E7%AC%AC1-11%E9%A0%81.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "wuling-viewpoint",
+  "name": "武嶺觀景台（合歡山）",
+  "type": "spot",
+  "lat": 24.137088,
+  "lon": 121.275824,
+  "elevationM": 3275,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "台14甲線最高點；合歡山國際暗空公園範圍；停車場即觀景台",
+  "sources": [
+   "https://recreation.forest.gov.tw/Forest/RA?typ_id=0300004",
+   "https://www.openstreetmap.org/way/153345299",
+   "https://www.openstreetmap.org/node/4178258752",
+   "https://www.wikidata.org/wiki/Q11124165",
+   "https://zh.wikipedia.org/wiki/武嶺"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "yuanfeng-viewpoint",
+  "name": "鳶峰觀景台（合歡山暗空公園）",
+  "type": "spot",
+  "lat": 24.117638,
+  "lon": 121.237371,
+  "elevationM": 2756,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "合歡山國際暗空公園主要觀星點之一；台14甲線",
+  "sources": [
+   "https://www.openstreetmap.org/way/237332550",
+   "https://www.openstreetmap.org/node/9378482996",
+   "https://www.gvm.com.tw/article/68021",
+   "https://n.yam.com/Article/20221210154405"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "kunyang-parking",
+  "name": "昆陽停車場（合歡山）",
+  "type": "spot",
+  "lat": 24.122203,
+  "lon": 121.272645,
+  "elevationM": null,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "合歡山國際暗空公園觀星點；台14甲線；冬季管制檢查哨",
+  "sources": [
+   "https://www.openstreetmap.org/way/244295299",
+   "https://zh.wikipedia.org/wiki/昆陽_(南投縣)",
+   "https://www.wikidata.org/wiki/Q15911156"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "songxue-lodge",
+  "name": "松雪樓（合歡山）",
+  "type": "spot",
+  "lat": 24.140916,
+  "lon": 121.285819,
+  "elevationM": 3150,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "合歡山國際暗空公園觀星點；住宿",
+  "sources": [
+   "https://recreation.forest.gov.tw/Forest/RA?typ_id=0300004",
+   "https://www.openstreetmap.org/way/237332552",
+   "https://zh.wikipedia.org/wiki/松雪樓",
+   "https://www.wikidata.org/wiki/Q101216758"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "hehuan-mountain-lodge",
+  "name": "合歡山莊（合歡山遊客服務中心）",
+  "type": "spot",
+  "lat": 24.142481,
+  "lon": 121.284287,
+  "elevationM": 3158,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "合歡主峰/合歡尖山步道口；林業保育署頁面註明遊客中心整修中",
+  "sources": [
+   "https://recreation.forest.gov.tw/Forest/RA?typ_id=0300004",
+   "https://www.openstreetmap.org/way/237332540",
+   "https://zh.wikipedia.org/wiki/合歡山遊客服務中心"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "tataka-parking",
+  "name": "塔塔加停車場（臺18線108.5K）",
+  "type": "spot",
+  "lat": 23.487168,
+  "lon": 120.889577,
+  "elevationM": 2609,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "塔塔加遊客中心旁；玉山國家公園；仰望玉山前峰/主峰方向",
+  "sources": [
+   "https://www.openstreetmap.org/way/329110722",
+   "https://hike.taiwan.gov.tw/nationpark/manasystem/news/files/news/df338cc2-6193-4d36-a13f-5dc438c325a9.pdf",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf",
+   "https://www.wikidata.org/wiki/Q10930746",
+   "https://zh.wikipedia.org/wiki/塔塔加"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "lulin-observatory",
+  "name": "鹿林天文台（鹿林前山）",
+  "type": "spot",
+  "lat": 23.469358,
+  "lon": 120.872625,
+  "elevationM": 2862,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "國立中央大學天文台；設施不對外開放，鹿林前山步道可達",
+  "sources": [
+   "https://www.openstreetmap.org/way/531890701",
+   "https://zh.wikipedia.org/wiki/鹿林天文台",
+   "https://en.wikipedia.org/wiki/Lulin_Observatory",
+   "https://hike.taiwan.gov.tw/files/%E7%8E%89%E5%B1%B1%E5%9C%8B%E5%AE%B6%E5%85%AC%E5%9C%92%E6%AD%A5%E9%81%93%E9%80%9A%E8%A8%8A%E9%BB%9E%E5%BD%99%E6%95%B4%E8%A1%A8.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "xiaoliyuan-viewpoint",
+  "name": "小笠原山觀景台（阿里山）",
+  "type": "spot",
+  "lat": 23.506128,
+  "lon": 120.823816,
+  "elevationM": 2488,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "360°觀景平台，林業保育署頁面述及夜觀星座；可眺玉山群峰",
+  "sources": [
+   "https://recreation.forest.gov.tw/Forest/RA?typ_id=0500001",
+   "https://www.openstreetmap.org/node/4414801212",
+   "https://www.openstreetmap.org/node/4491269999",
+   "https://zh.wikipedia.org/wiki/小笠原山"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "taipingshan-lodge",
+  "name": "太平山莊（太平山國家森林遊樂區）",
+  "type": "spot",
+  "lat": 24.492968,
+  "lon": 121.535997,
+  "elevationM": null,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "宜蘭大同；住宿區；分岐點停車場在北方約530 m；來源僅有區域概略高程，與地形資料差 40 m 以上，改用地形資料",
+  "sources": [
+   "https://recreation.forest.gov.tw/Forest/RA?typ_id=0100001",
+   "https://www.openstreetmap.org/node/1874144367",
+   "https://www.openstreetmap.org/node/6162597498"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "taipingshan-sunrise-14k",
+  "name": "翠峰景觀道路14K日出觀景台（太平山）",
+  "type": "spot",
+  "lat": 24.509986,
+  "lon": 121.594211,
+  "elevationM": null,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "面東觀景點，可觀雲海、日出",
+  "sources": [
+   "https://recreation.forest.gov.tw/Forest/RA?typ_id=0100001",
+   "https://www.openstreetmap.org/node/7689976464"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "cuifeng-lake-platform",
+  "name": "翠峰湖觀湖平台（太平山）",
+  "type": "spot",
+  "lat": 24.512914,
+  "lon": 121.609332,
+  "elevationM": 1870,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "臺灣最大高山湖泊；環山步道東口附近",
+  "sources": [
+   "https://recreation.forest.gov.tw/Forest/RA?typ_id=0100001",
+   "https://www.openstreetmap.org/node/2345879179",
+   "https://zh.wikipedia.org/wiki/翠峰湖"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "dongyanshan-summit",
+  "name": "東眼山頂三角點觀景平台",
+  "type": "spot",
+  "lat": 24.825008,
+  "lon": 121.417657,
+  "elevationM": 1212,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "可眺臺北盆地；自小型停車場步行約1小時",
+  "sources": [
+   "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200003",
+   "https://www.openstreetmap.org/node/1474247330",
+   "https://zh.wikipedia.org/wiki/東眼山國家森林遊樂區"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "guanwu-parking",
+  "name": "觀霧遊客中心小型車停車場",
+  "type": "spot",
+  "lat": 24.505731,
+  "lon": 121.11343,
+  "elevationM": null,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "雪霸國家公園邊緣；大鹿林道；來源僅有區域概略高程，與地形資料差 40 m 以上，改用地形資料",
+  "sources": [
+   "https://recreation.forest.gov.tw/Forest/RA?typ_id=0200004",
+   "https://www.openstreetmap.org/way/438217999",
+   "https://www.wikidata.org/wiki/Q16929335"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "xiaoxueshan-tianchi",
+  "name": "小雪山天池（大雪山國家森林遊樂區）",
+  "type": "spot",
+  "lat": 24.282734,
+  "lon": 121.027502,
+  "elevationM": 2600,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "大雪山林道（230林道）50K附近；池旁瑞雪亭",
+  "sources": [
+   "https://recreation.forest.gov.tw/Forest/RA?typ_id=0300003",
+   "https://www.openstreetmap.org/way/233084596"
+  ],
+  "confidence": "high"
+ },
+ {
+  "id": "qingtiangang",
+  "name": "擎天崗遊客服務站",
+  "type": "spot",
+  "lat": 25.167238,
+  "lon": 121.574222,
+  "elevationM": 770,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "陽明山國家公園；草原；臺北近郊觀星點",
+  "sources": [
+   "https://www.openstreetmap.org/way/263304463",
+   "https://zh.wikipedia.org/wiki/擎天崗",
+   "https://www.wikidata.org/wiki/Q11078643",
+   "https://uptogo.com.tw/?p=1728752"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "id": "qixingtan-beach",
+  "name": "七星潭海灘（海堤紀念碑）",
+  "type": "spot",
+  "lat": 24.032734,
+  "lon": 121.627572,
+  "elevationM": null,
+  "towerHeightM": null,
+  "lightHeightM": null,
+  "note": "花蓮新城；面東礫石海灘",
+  "sources": [
+   "https://www.openstreetmap.org/node/3878222308",
+   "https://en.wikipedia.org/wiki/Qixingtan_Beach",
+   "https://www.wikidata.org/wiki/Q16890300"
+  ],
+  "confidence": "medium"
+ }
+]
